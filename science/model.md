@@ -6,7 +6,7 @@
 
 The chain has n sites, numbered from 1 to n. The signal is one excitation delocalized across the endpoints, with a relative sign s chosen uniformly from +1 and −1. Write its state, including the auxiliary systems, as
 
-> `|ψₛ⟩ = (|L⟩ + s |R⟩)/√2.`
+> \|ψₛ⟩ = (\|L⟩ + s \|R⟩)/√2.
 
 The two branches have the same product background of local charge eigenstates. In L the left signal mode is occupied and the right empty. In R the occupations are reversed. All charges are nonnegative integers. Each site has a finite-dimensional Hilbert space with total charge operator Nᵢ of spectrum in {0,…,q}, including every auxiliary degree of freedom. The fixed integer q is at least one. Degeneracies of the charge are permitted, for example a neutral bit. The designer can choose the local spaces, background and gates under these restrictions. The protocol below needs only charge zero or one per site. The readout bounds also apply to local mixtures supported at one charge, by decomposing each site into pure states in that sector and using convexity of total variation.
 
@@ -20,7 +20,7 @@ Finally measure each site in a local charge eigenbasis. Keep the full basis labe
 
 For a fixed experiment let p₊ and p₋ be the distributions of the full record y for the two signs. Define the visibility V by
 
-> `V = ½ Σ_y |p₊(y) − p₋(y)|.`
+> V = ½ Σ\_y \|p₊(y) − p₋(y)\|.
 
 Guess the more likely sign at each record. Adding the larger of the two probabilities at each y, with prior weight 1/2, gives success (1+V)/2. This is a single-use decision. No conditioning on successful runs is allowed in the score.
 
@@ -28,12 +28,12 @@ Guess the more likely sign at each record. Adding the larger of the two probabil
 
 Let Vopt be the supremum of V over allowed experiments. For integer 24 ≤ D ≤ n/16, take
 
-> `M = 1 + floor((n − 2D − 2)/(2D)),`  
-> `b = floor(D/12),     K = floor((n − 2)/(2b)).`
+> M = 1 + floor((n − 2D − 2)/(2D)),  
+> b = floor(D/12),     K = floor((n − 2)/(2b)).
 
 Then
 
-> `cos(π/(b+2))^K  ≤  Vopt  ≤  cos(π/(2qD+2))^M.`
+> cos(π/(b+2))\^K  ≤  Vopt  ≤  cos(π/(2qD+2))\^M.
 
 Both bounds have negative logarithm of order n/D³ at fixed q. One factor of D comes from the number of well-separated places where a count can expose which endpoint held the particle. The other two come from the penalty for shifting a count distribution of width D by one. The [cut argument](cuts.md) controls arbitrary allowed circuits. The [readout construction](relay.md) makes the count penalty attainable on independent links.
 
