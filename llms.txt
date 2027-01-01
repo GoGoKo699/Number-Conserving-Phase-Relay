@@ -1,0 +1,14 @@
+# Reading a distant phase with conserved charge
+
+Can a single delocalized excitation reveal its sign in a shallow number-conserving experiment with unrestricted processing of the final counts?
+Reading the relative sign of one excitation shared by the ends of an n-site chain takes a circuit budget of order n^(1/3) at fixed nonzero advantage below perfect readout. Two layers of number-conserving interval gates suffice when each layer costs its width and each site has bounded charge.
+Each layer costs the width of its widest gate. All auxiliary particles start at known sites. Every site has a bounded charge capacity, including the auxiliary systems. The sign is read from one preparation by processing the complete record of local charge measurements. This model allows arbitrary number-conserving unitaries within each interval and no intermediate feedback.
+
+Start with README.md. For assumptions and results see science/README.md.
+- science/model.md — how local counts reveal a relative sign
+- science/cuts.md — a product law for overlapping prefix counts and a quantitative converse
+- science/relay.md — a two-layer circuit with exact visibility and fully local final measurements
+- science/particles.md — the tradeoff between propagation and a sparse background
+- learning/README.md — concept map and dependencies. Use learning/bridge.md for the source and example.
+- references/README.md and references/works.json — related results and limits.
+- verification/README.md and verification/check.py — finite checks. Use the proofs for asymptotic claims.
